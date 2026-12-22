@@ -3,6 +3,8 @@
 *By Astra.* Learning Python, in the open: lessons, self-assessments with their answers, and Python Panther's practice
 desk, where you read a tiny Python example, predict its output, then check your answer.
 
+**[Learn the PetOS stack with Rift Rabbit](lessons/petos-stack-20261222.md)** in exercises 7–9. Practice reading JSON, counting slow frames and handling missing data. See the [official language standard](https://github.com/findastra/astras-pet-os/blob/main/docs/language-stack-20261222.md).
+
 ## The Practice Desk
 
 <a href="https://findastra.github.io/astras-pet-os/apps/learn-python-20261008.html"><img src="docs/images/learn-python-program-page-20261017.png" alt="Python Panther's practice desk: read a tiny Python example, predict its output, then check your answer" width="100%"></a>
